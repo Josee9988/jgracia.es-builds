@@ -1,0 +1,26 @@
+# Jose Gracia Berenguer (Josee9988)
+
+> Personal portfolio, digital CV and cover letter of Jose Gracia Berenguer: backend Software Engineer (Java, Spring Boot) with Angular and TypeScript, working in R&D at EDICOM (Valencian Community, Spain). The website is available in Spanish, English, French, Italian and Portuguese.
+
+## Summary
+- Current role: Software Engineer (R&D) at EDICOM since 06/2024, Core team of 7-10 people. About 80% backend (Java 21-25, Spring Boot 3 and 4, Spring Security, JPA/Hibernate, MySQL, Maven, REST APIs documented with Swagger/OpenAPI, Elasticsearch, Hazelcast; concurrent, multithreaded and distributed software, microservices) and 20% frontend (Angular, TypeScript). SCRUM, Docker, Kubernetes, GitLab CI/CD, GitHub Copilot, UNIX-like environments.
+- Took a concurrent, distributed synchronisation tool from scratch to production (checks hundreds of thousands of files a day in under 30 minutes, where the previous non-concurrent process took four times as long; unifies the workflows of 4 working groups across 2 departments; replaced a largely manual process with a structured flow and cut coordination time between teams; rollbacks, audit endpoints, email and Zoom notifications; Hazelcast distributed locks, Caffeine caching, dynamic configuration, Elasticsearch for data and logs, APM and ELK) and, with other colleagues, built several team services, including a permissions manager for secure file systems (Spring Boot, MySQL, Angular viewer). Every project is deployed to Kubernetes; JUnit and Mockito tests always above 80% coverage in SonarQube.
+- 4 internal talks given at EDICOM: "New features in TypeScript 4.9-5.4" (https://careers.edicomgroup.com/blogtech/frontend-nuevas-funcionalidades-de-typescript-4-9-5-4/), "Docker optimisation and best practices" (https://careers.edicomgroup.com/blogtech/frontend-optimizacion-y-buenas-practicas-con-docker/), "Spring Boot 4 and Java roadmap: what's coming and how it affects the backend" (https://careers.edicomgroup.com/blogtech/roadmap-de-spring-boot-y-java-que-viene-y-como-afecta-al-backend/) and "Migrating to JUnit 6" (no article yet). Co-author of the three articles (in Spanish) on the EDICOM BlogTech.
+- Previous: Zitycard (full-stack and mobile, 04/2023-06/2024), private tutor (2021-2024), Entradas a tu Alcance (2020), acceseo (2018).
+- Education: Computer Science Engineering (UPV, 2020-2024, best academic record award, honours in the final degree project "Sports Connect", an all-in-one sports management platform), Higher Technician in Web Application Development, Technician in Microcomputer Systems and Networks.
+- Languages: Spanish (native), English C2 Proficiency (Cambridge, 06/2025), Valencian (second mother tongue), Italian (A2, in progress).
+- Open source: project-template (almost 1,000 stars), MinifyAll (VS Code extension, nearly 200,000 installs), MinifyAllCli, Filter-Pipe-ngx (https://github.com/Josee9988).
+
+## Pages
+- [Home: about, studies, experience, technologies, projects, certifications, contact](https://jgracia.es/)
+- [LinkedIn posts](https://jgracia.es/#/linkedin-posts)
+- [About me](https://jgracia.es/#/sobre-mi)
+- [Open source projects](https://jgracia.es/#/proyectos)
+- [Frequently asked questions](https://jgracia.es/#/preguntas-frecuentes)
+- [Technical information of the site](https://jgracia.es/#/tech-info)
+
+## CV and profiles
+- [CV (Spanish, PDF)](https://jgracia.es/assets/pdfs/Jose_Gracia_Berenguer_CV_ES.pdf)
+- [CV (English, PDF)](https://jgracia.es/assets/pdfs/Jose_Gracia_Berenguer_CV_EN.pdf)
+- [LinkedIn](https://www.linkedin.com/in/jose-gracia/)
+- [GitHub](https://github.com/Josee9988)
