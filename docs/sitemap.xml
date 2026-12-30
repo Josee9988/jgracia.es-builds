@@ -1,36 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- The web uses hash routing (https://jgracia.es/#/page): the fragment is not indexed separately by search engines. -->
+  <!-- Only the home: the other pages use hash routing (https://jgracia.es/#/page) and search engines ignore the fragment, so they would all be this same address. -->
   <url>
     <loc>https://jgracia.es/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://jgracia.es/#/linkedin-posts</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://jgracia.es/#/sobre-mi</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://jgracia.es/#/proyectos</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://jgracia.es/#/preguntas-frecuentes</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://jgracia.es/#/tech-info</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://jgracia.es/#/sitemap</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://jgracia.es/#/curriculum</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>

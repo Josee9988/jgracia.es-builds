@@ -6,13 +6,6 @@
   <a href="https://jgracia.es">
     <img width="20%" src="https://i.imgur.com/tqAidcZ.png" alt="@Josee9988/jgracia's logo">
   </a>
-  <br>
-  <a href="https://github.com/Josee9988/jgracia.es/issues">
-    <img src="https://img.shields.io/github/issues/Josee9988/jgracia?color=0088ff&style=for-the-badge&logo=github" alt="Josee9988/jgracia's issues"/>
-  </a>
-  <a href="https://github.com/Josee9988/jgracia.es/pulls">
-    <img src="https://img.shields.io/github/issues-pr/Josee9988/jgracia?color=0088ff&style=for-the-badge&logo=github"  alt="Josee9988/jgracia's pull requests"/>
-  </a>
 </div>
 
 ---
@@ -79,7 +72,7 @@
 | `npm run test:e2e:dev` | same tests against `ng serve` |
 | `npm run build:cv` / `npm run check:cv` | compile the CVs / validate them as an ATS would read them |
 
-Requires Node `^22.12` or `>=24` (Angular 22 asks for 22.22+ or 24).
+Requires Node `^22.22.3`, `^24.15.0` or `>=26` (see `engines` in `package.json`).
 
 ---
 
@@ -134,9 +127,6 @@ jgracia was generated from *[Josee9988/project-template](https://github.com/Jose
 ## 🎉 Was the portfolio helpful? Please help us raise these numbers up
 
 [![GitHub followers](https://img.shields.io/github/followers/Josee9988.svg?style=social)](https://github.com/Josee9988)
-[![GitHub stars](https://img.shields.io/github/stars/Josee9988/jgracia.es.svg?style=social)](https://github.com/Josee9988/jgracia/stargazers)
-[![GitHub watchers](https://img.shields.io/github/watchers/Josee9988/jgracia.es.svg?style=social)](https://github.com/Josee9988/jgracia/watchers)
-[![GitHub forks](https://img.shields.io/github/forks/Josee9988/jgracia.es.svg?style=social)](https://github.com/Josee9988/jgracia/network/members)
 [![Sponsor](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=github-sponsors&color=red&style=social)](https://github.com/sponsors/Josee9988)
 
 Enjoy! 😃

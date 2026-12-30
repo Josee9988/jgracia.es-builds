@@ -1,6 +1,6 @@
 # Jose Gracia Berenguer (Josee9988)
 
-> Personal portfolio, digital CV and cover letter of Jose Gracia Berenguer: backend Software Engineer (Java, Spring Boot) with Angular and TypeScript, working in R&D at EDICOM (Valencian Community, Spain). The website is available in Spanish, English, French, Italian and Portuguese.
+> Personal portfolio, digital CV and cover letter of Jose Gracia Berenguer: backend Software Engineer (Java, Spring Boot) with Angular and TypeScript, working in R&D at EDICOM (Valencian Community, Spain). The website is available in Spanish, English, French, Italian, Portuguese and German.
 
 ## Summary
 - Current role: Software Engineer (R&D) at EDICOM since 06/2024, Core team of 7-10 people. About 80% backend (Java 21-25, Spring Boot 3 and 4, Spring Security, JPA/Hibernate, MySQL, Maven, REST APIs documented with Swagger/OpenAPI, Elasticsearch, Hazelcast; concurrent, multithreaded and distributed software, microservices) and 20% frontend (Angular, TypeScript). SCRUM, Docker, Kubernetes, GitLab CI/CD, GitHub Copilot, UNIX-like environments.
@@ -9,10 +9,11 @@
 - Previous: Zitycard (full-stack and mobile, 04/2023-06/2024), private tutor (2021-2024), Entradas a tu Alcance (2020), acceseo (2018).
 - Education: Computer Science Engineering (UPV, 2020-2024, best academic record award, honours in the final degree project "Sports Connect", an all-in-one sports management platform), Higher Technician in Web Application Development, Technician in Microcomputer Systems and Networks.
 - Languages: Spanish (native), English C2 Proficiency (Cambridge, 06/2025), Valencian (second mother tongue), Italian (A2, in progress).
-- Open source: project-template (almost 1,000 stars), MinifyAll (VS Code extension, nearly 200,000 installs), MinifyAllCli, Filter-Pipe-ngx (https://github.com/Josee9988).
+- Open source: project-template (almost 1,000 stars), MinifyAll (VS Code extension, over 200,000 installs), MinifyAllCli, Filter-Pipe-ngx (https://github.com/Josee9988).
+- Personal project: JData Screens, a data screens app for Garmin watches (Connect IQ, Monkey C), and its 3D website (https://jdatascreens.jgracia.es, TypeScript and Three.js; code at https://github.com/Josee9988/jdatascreens.jgracia.es).
 
 ## Pages
-- [Home: about, studies, experience, technologies, projects, certifications, contact](https://jgracia.es/)
+- [Home: about, experience, technologies, studies, projects, certifications, contact](https://jgracia.es/)
 - [LinkedIn posts](https://jgracia.es/#/linkedin-posts)
 - [About me](https://jgracia.es/#/sobre-mi)
 - [Open source projects](https://jgracia.es/#/proyectos)

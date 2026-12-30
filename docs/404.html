@@ -1,1 +1,11 @@
-<script>const path=window.location.pathname.slice(1);localStorage.setItem("path",path);window.location.href="../";</script>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Jose Gracia Berenguer | jgracia.es</title>
+  <!-- GitHub Pages serves this page for unknown addresses. The routes of the web have a hash, so /sobre-mi is sent to /#/sobre-mi (unknown routes end in the home) -->
+  <script>location.replace('/#/' + location.pathname.replace(/^\/+|\/+$/g, ''));</script>
+</head>
+<body><p><a href="/">jgracia.es</a></p></body>
+</html>
