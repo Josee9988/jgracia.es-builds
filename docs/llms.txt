@@ -10,7 +10,7 @@
 - Education: Computer Science Engineering (UPV, 2020-2024, best academic record award, honours in the final degree project "Sports Connect", an all-in-one sports management platform), Higher Technician in Web Application Development, Technician in Microcomputer Systems and Networks.
 - Languages: Spanish (native), English C2 Proficiency (Cambridge, 06/2025), Valencian (second mother tongue), Italian (A2, in progress).
 - Open source: project-template (almost 1,000 stars), MinifyAll (VS Code extension, over 200,000 installs), MinifyAllCli, Filter-Pipe-ngx (https://github.com/Josee9988).
-- Personal project: JData Screens, a data screens app for Garmin watches (Connect IQ, Monkey C), and its 3D website (https://jdatascreens.jgracia.es, TypeScript and Three.js; code at https://github.com/Josee9988/jdatascreens.jgracia.es).
+- Personal project: JData Screens, a data screens app for Garmin watches (Connect IQ, Monkey C), published on the Connect IQ Store (https://apps.garmin.com/apps/0a33ac42-b209-4846-89e3-9a645efedaa9), and its 3D website (https://jdatascreens.jgracia.es, TypeScript and Three.js; code at https://github.com/Josee9988/jdatascreens.jgracia.es).
 
 ## Pages
 - [Home: about, experience, technologies, studies, projects, certifications, contact](https://jgracia.es/)
